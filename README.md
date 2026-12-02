@@ -15,8 +15,11 @@ Python-Paket für die Interaktion mit der everything3 API.
 
 ## Installation
 
+Keine externen Abhängigkeiten erforderlich. Das Paket nutzt ausschließlich die Python-Standardbibliothek.
+
 ```bash
 pip install -r requirements.txt
+# oder einfach direkt importieren, da requirements.txt leer ist
 ```
 
 ## Verwendung

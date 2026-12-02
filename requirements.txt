@@ -1,0 +1,3 @@
+# Keine externen Abhängigkeiten erforderlich.
+# alles3Pipe nutzt ausschließlich die Python-Standardbibliothek
+# (struct, ctypes, queue, threading, time) sowie interne Projektmodule.
